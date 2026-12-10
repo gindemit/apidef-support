@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private account or organization support
+    url: https://dash.apidef.io/
+    about: Open Support in your organization to send a private ticket.
+  - name: Private contact during an outage or for a security report
+    url: https://apidef.io/company/
+    about: Use the private contact listed on the ApiDef company page.

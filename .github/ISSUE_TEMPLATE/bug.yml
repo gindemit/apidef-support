@@ -1,0 +1,32 @@
+name: Report a bug
+description: Report a reproducible problem with the ApiDef CLI, API, or dashboard.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: checkboxes
+    id: public-report
+    attributes:
+      label: Public report
+      options:
+        - label: I checked this report and its attachments for secrets, private documents, and customer data.
+          required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment and version
+      description: Include the affected host, CLI version, and operating system if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Share a minimal example using synthetic data.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true

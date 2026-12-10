@@ -1,0 +1,32 @@
+name: Report an outage
+description: Report a currently unavailable ApiDef service or download.
+title: "[Outage] "
+labels: [outage]
+body:
+  - type: checkboxes
+    id: public-report
+    attributes:
+      label: Public report
+      options:
+        - label: I checked this report and its attachments for secrets, private documents, and customer data.
+          required: true
+  - type: input
+    id: service
+    attributes:
+      label: Affected service and environment
+    validations:
+      required: true
+  - type: input
+    id: first-seen
+    attributes:
+      label: When it started
+      description: Include the date, time, and time zone if known.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What is unavailable
+      description: Include a public URL and HTTP status if available.
+    validations:
+      required: true
